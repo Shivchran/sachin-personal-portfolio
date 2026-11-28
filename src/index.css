@@ -286,3 +286,20 @@ button { cursor: pointer; }
     margin: auto;
   }
 }
+
+.skill-groups {
+  display: grid;
+  gap: 24px;
+}
+
+.skill-group h3 {
+  font-size: 17px;
+  margin-bottom: 15px;
+  color: #202124;
+}
+
+.skill-group .skills-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
