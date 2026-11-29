@@ -69,7 +69,7 @@ const projects = [
     description:
       "An interactive Tic-Tac-Toe game featuring an AI opponent and custom JavaScript game logic.",
     tech: ["HTML5", "CSS3", "JavaScript"],
-    live: "https://zero-kata-zuu3.onrender.com.html",
+    live: "https://zero-kata-zuu3.onrender.com",
     github: "",
     type: "Frontend"
   },
