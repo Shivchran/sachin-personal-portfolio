@@ -69,7 +69,7 @@ const projects = [
     description:
       "An interactive Tic-Tac-Toe game featuring an AI opponent and custom JavaScript game logic.",
     tech: ["HTML5", "CSS3", "JavaScript"],
-    live: "https://zero-kata-zuu3.onrender.com/ai.html",
+    live: "https://zero-kata-zuu3.onrender.com.html",
     github: "",
     type: "Frontend"
   },
@@ -79,7 +79,7 @@ const projects = [
     description:
       "A deployed web application. Explore the live interface.",
     tech: ["Web Development"],
-    live: "https://sprintdesk-plum.vercel.app/login",
+    live: "https://sprintdesk-plum.vercel.app",
     github: "",
     type: "Web App"
   }
